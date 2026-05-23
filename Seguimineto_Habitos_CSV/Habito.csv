@@ -1,0 +1,21 @@
+id_habito;nombre;descripcion;estado;fecha_creacion;id_usuario
+1;Leer;"Leer 30 minutos diarios";activo;2025-02-01;1
+2;Ejercicio;"Rutina física diaria";activo;2025-02-01;1
+3;Meditar;"Meditar 10 minutos";activo;2025-02-02;2
+4;"Estudiar SQL";"Practicar bases de datos";activo;2025-02-03;3
+5;"Tomar agua";"Consumir 2 litros de agua";activo;2025-02-04;4
+6;"Dormir temprano";"Dormir antes de las 11";activo;2025-02-04;5
+7;Correr;"Correr 5km";activo;2025-02-05;6
+8;Programar;"Practicar programación";activo;2025-02-05;7
+9;"Escribir diario";"Escribir reflexiones";activo;2025-02-06;8
+10;"Estudiar inglés";"Practicar inglés";activo;2025-02-06;9
+11;"Ahorrar dinero";"Guardar dinero semanalmente";activo;2025-02-07;10
+12;Yoga;"Rutina de yoga";activo;2025-02-07;2
+13;"Leer Biblia";"Lectura espiritual";activo;2025-02-08;3
+14;"Practicar diseño";"Diseño UI/UX";activo;2025-02-08;4
+15;"Aprender Python";"Curso de Python";activo;2025-02-09;5
+16;"Ordenar cuarto";"Mantener limpio el cuarto";activo;2025-02-09;6
+17;"Despertar temprano";"Levantarse a las 6am";activo;2025-02-10;7
+18;"Practicar guitarra";"Ensayar guitarra";activo;2025-02-10;8
+19;"Hacer tareas";"Completar tareas universitarias";activo;2025-02-11;9
+20;Caminar;"Caminar 30 minutos";activo;2025-02-11;10
